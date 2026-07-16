@@ -3,153 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | ERNA School of Fashion &amp; Design</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <title>About Us - Cherl's Mothercare</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<div class="top-bar">
-  <div class="container">
-    <div class="top-bar-left">
-      <a href="tel:+233547642937"><i class="fas fa-phone-alt"></i> +233 54 764 2937</a>
-    </div>
-    <div class="top-bar-right">
-      <a href="coming-soon.html"><i class="fab fa-facebook-f"></i> Facebook</a>
-      <a href="coming-soon.html"><i class="fab fa-instagram"></i> Instagram</a>
-    </div>
-  </div>
-</div>
-
-<header class="main-header">
-  <div class="container">
-    <a href="index.html" class="logo">
-      <img src="IMAGES/main logo.png" alt="ERNA School of Fashion and Design Logo">
-      <div class="logo-text">
-        ERNA School of Fashion
-        <span>Fashion &amp; Design Academy</span>
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <img src="IMAGES/LOGO.png" alt="Cherl's Mothercare">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html" style="color: var(--accent);">About</a></li>
+        <li><a href="promos.html">Promos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="cart-btn" title="Shopping Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="mobile-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-    </a>
-    <nav class="main-nav" id="mainNav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="courses.html">Courses</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="admission.html">Admission</a>
-      <a href="faq.html">FAQ</a>
-      <a href="contact.html">Contact</a>
-      <a href="coming-soon.html" class="nav-cta">Apply Now</a>
-    </nav>
-    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
-      <i class="fas fa-bars"></i>
-    </button>
-  </div>
-</header>
+    </div>
+  </nav>
 
-<section class="coming-soon-hero" style="min-height: 70vh;">
-  <div class="coming-soon-content">
-    <i class="fas fa-paint-brush coming-soon-icon"></i>
-    <h1>Coming Soon</h1>
-    <p class="coming-soon-sub">This page is under development. In the meantime, let's work on your brand.</p>
-    <div class="coming-soon-services">
-      <h2>RASHLYN GRAPHICS — Our Services</h2>
-      <div class="services-grid">
-        <div class="service-card">
-          <i class="fas fa-palette"></i>
-          <h3>Graphic Design</h3>
-          <p>Logos, flyers, posters, social media graphics, and brand identity design.</p>
+  <!-- COMING SOON -->
+  <div class="coming-soon-page">
+    <section class="coming-soon-hero">
+      <div class="coming-soon-content">
+        <div class="coming-soon-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
         </div>
-        <div class="service-card">
-          <i class="fas fa-laptop-code"></i>
-          <h3>Web Design</h3>
-          <p>Modern, responsive websites for businesses, schools, and brands.</p>
-        </div>
-        <div class="service-card">
-          <i class="fas fa-print"></i>
-          <h3>Print Services</h3>
-          <p>Business cards, banners, brochures, stickers, and large format printing.</p>
-        </div>
+        <h1>About <span>Us</span> Coming Soon</h1>
+        <p class="page-subtitle">We're crafting our story to share with you. Stay tuned to learn more about Cherl's Mothercare and our mission.</p>
+        <span class="coming-date">Launching Soon!</span>
+        <br>
+        <a href="index.html" class="btn btn-primary back-home"><span>Back to Home</span></a>
+      </div>
+    </section>
 
-        <div class="service-card">
-          <i class="fas fa-bullhorn"></i>
-          <h3>Brand Strategy</h3>
-          <p>Brand naming, positioning, style guides, and marketing materials.</p>
+    <!-- Rashlyn Graphics Ad -->
+    <section style="padding: 0 20px;">
+      <div class="rashlyn-ad">
+        <span class="ad-badge">Website by</span>
+        <h3>Rashlyn Graphics</h3>
+        <p>Professional web design, graphic design, and digital branding services. Let us build your online presence today!</p>
+        <div class="services-grid">
+          <div class="service-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <span>Web Design</span>
+          </div>
+          <div class="service-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            <span>Graphic Design</span>
+          </div>
+          <div class="service-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span>Brand Identity</span>
+          </div>
+        </div>
+        <div class="ad-contact">
+          <a href="tel:0547642937">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            054 764 2937
+          </a>
         </div>
       </div>
-    </div>
-    <div class="hero-buttons" style="margin-top: 40px;">
-      <a href="tel:+233547642937" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call 054 764 2937</a>
-      <a href="https://wa.me/233547642937?text=Hello%20RASHLYN%20GRAPHICS%2C%20I%20need%20a%20design." target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
-    </div>
+    </section>
   </div>
-</section>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-logo">RASHLYN GRAPHICS</div>
-        <p>Professional design and branding solutions for businesses, schools, and brands. Let's bring your vision to life.</p>
-      </div>
-      <div>
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="courses.html">Courses</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
-          <li><a href="admission.html">Admission</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Services</h4>
-        <ul>
-          <li><a href="coming-soon.html">Graphic Design</a></li>
-          <li><a href="coming-soon.html">Web Design</a></li>
-          <li><a href="coming-soon.html">Print Services</a></li>
-          <li><a href="coming-soon.html">Print Services</a></li>
-          <li><a href="coming-soon.html">Brand Strategy</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="tel:+233547642937">+233 54 764 2937</a></li>
-          <li><a href="https://wa.me/233547642937" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="coming-soon.html">Facebook</a></li>
-          <li><a href="coming-soon.html">Instagram</a></li>
-        </ul>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cherl's Mothercare. All rights reserved.</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      &copy; 2026 RASHLYN GRAPHICS. All rights reserved.
-    </div>
-  </div>
-</footer>
+  </footer>
 
-<script>
-const toggle = document.getElementById('mobileToggle');
-const nav = document.getElementById('mainNav');
-toggle.addEventListener('click', () => {
-  nav.classList.toggle('active');
-  const icon = toggle.querySelector('i');
-  icon.classList.toggle('fa-bars');
-  icon.classList.toggle('fa-times');
-});
-nav.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    nav.classList.remove('active');
-    const icon = toggle.querySelector('i');
-    icon.classList.add('fa-bars');
-    icon.classList.remove('fa-times');
-  });
-});
-</script>
-
+  <script>
+    document.querySelector('.mobile-toggle').addEventListener('click', function() {
+      this.classList.toggle('active');
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+  </script>
 </body>
 </html>
